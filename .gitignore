@@ -1,0 +1,20 @@
+# Fichiers compilés
+*.class
+bin/
+build/
+target/
+
+# IDE
+.idea/
+*.iml
+.settings/
+.project
+.classpath
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
