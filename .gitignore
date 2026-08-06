@@ -25,3 +25,4 @@ replay_pid*
 
 bin/
 .DS_Store
+config.properties
